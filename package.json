@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@notionhq/client": "^2.2.15",
-    "@prisma/client": "^6.19.2",
+    "@prisma/client": "^7.10.1",
     "@slack/bolt": "^4.6.0",
     "@slack/web-api": "^7.13.0",
     "date-fns": "^4.1.0",
